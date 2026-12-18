@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary (Modern Ocean Sapphire) -->
+    <color name="colorPrimary">#0284C7</color>
+    <color name="colorPrimaryDark">#0369A1</color>
+    <color name="colorPrimaryLight">#E0F2FE</color>
+    <color name="colorPrimaryContainer">#BAE6FD</color>
+
+    <!-- Brand Secondary (Fresh Mint Teal) -->
+    <color name="colorSecondary">#0D9488</color>
+    <color name="colorSecondaryDark">#0F766E</color>
+    <color name="colorSecondaryLight">#CCFBF1</color>
+
+    <!-- Accent & State -->
+    <color name="colorAccent">#F59E0B</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorSuccess">#10B981</color>
+
+    <!-- Neutrals & Surfaces -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceVariant">#F1F5F9</color>
+    <color name="cardStroke">#E2E8F0</color>
+
+    <!-- Typography -->
+    <color name="textPrimary">#0F172A</color>
+    <color name="textSecondary">#64748B</color>
+    <color name="textMuted">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_active">#0284C7</color>
+    <color name="bottom_nav_inactive">#94A3B8</color>
+</resources>

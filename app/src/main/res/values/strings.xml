@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kaaba Scanner</string>
+    <string name="title_beranda">Beranda</string>
+    <string name="title_deteksi">Deteksi Label</string>
+    <string name="title_riwayat">Riwayat</string>
+    <string name="title_panduan">Panduan Label</string>
+    <string name="title_tentang">Tentang Aplikasi</string>
+    <string name="deskripsi_tentang">Aplikasi ini dibangun sebagai implementasi dari penelitian skripsi berjudul:\n\n&quot;Sistem Deteksi Label Perawatan Pakaian Menggunakan Metode OCR dan SVM pada Kaaba Coin Laundry&quot;\n\nAplikasi ini membantu petugas laundry untuk mendeteksi dan memahami simbol-simbol label perawatan pada pakaian secara otomatis menggunakan teknologi pengenalan karakter optis (OCR) dan mesin vektor pendukung (SVM).</string>
+    <string name="teknologi_tentang">• OCR (Optical Character Recognition)\n• SVM (Support Vector Machine)\n• Android Jetpack (Room, LiveData, ViewModel)\n• CameraX\n• Navigation Component\n• Material Design 3</string>
+    <string name="pengembang_tentang">Muhammad Dafa Aziz\nProyek Skripsi\nVersi 1.0</string>
+
+    <!-- Login Strings -->
+    <string name="login_title">Masuk ke Akun</string>
+    <string name="login_subtitle">Silakan masuk menggunakan akun Anda</string>
+    <string name="login_header_desc">Sistem Deteksi Label Laundry • Kaaba Coin Laundry</string>
+    <string name="hint_username">Username / ID Pengguna</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Ingat Saya</string>
+    <string name="btn_help">Bantuan?</string>
+    <string name="btn_login">Masuk</string>
+    <string name="footer_copyright">Kaaba Coin Laundry © 2026 • Versi 1.0</string>
+    <string name="error_empty_username">Username tidak boleh kosong</string>
+    <string name="error_empty_password">Password tidak boleh kosong</string>
+    <string name="error_invalid_credentials">Username atau password salah!</string>
+    <string name="dialog_help_title">Bantuan Masuk</string>
+    <string name="dialog_help_message">Gunakan akun Anda untuk masuk:\n\n• Administrator: admin (password: admin123)\n• Pelanggan: pelanggan (password: pelanggan123)\n\nAtau gunakan username dan password pelanggan Anda.</string>
+    <string name="dialog_logout_title">Konfirmasi Keluar</string>
+    <string name="dialog_logout_message">Apakah Anda yakin ingin keluar dari akun?</string>
+    <string name="btn_logout">Keluar dari Akun</string>
+    <string name="user_active_title">Akun Pengguna Aktif</string>
+    <string name="petugas_greeting">👤 %1$s</string>
+
+    <!-- Panduan & Simbol Strings -->
+    <string name="total_simbol_format">%1$d Simbol Terdaftar</string>
+    <string name="btn_cetak_pdf">Cetak</string>
+    <string name="btn_tambah_simbol">Tambah</string>
+    <string name="katalog_simbol_title">Katalog Simbol ISO 3758</string>
+    <string name="dialog_tambah_simbol_title">Tambah Simbol Baru</string>
+    <string name="dialog_tambah_simbol_subtitle">Tambahkan simbol &amp; instruksi perawatan</string>
+    <string name="hint_kode_simbol">Kode Simbol (misal: W50, I4)</string>
+    <string name="hint_nama_simbol">Nama Simbol (misal: Cuci Mesin 50°C)</string>
+    <string name="hint_kategori_label">Kategori Label</string>
+    <string name="hint_deskripsi_simbol">Deskripsi &amp; Instruksi Perawatan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_simpan_simbol">Simpan Simbol</string>
+</resources>
